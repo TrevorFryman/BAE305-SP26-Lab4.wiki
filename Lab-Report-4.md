@@ -83,6 +83,14 @@ Familiarize yourself with the Arduino IDE and RedBoard.
 > Code 4: Using the _map_ and _analogWrite_ functions within the code.
 
 # Results
+**Part 1 - Blinking an LED**
+* The _Blink_ program causes a blue light on the RedBoard to blink every second. Within the program, there are three major sections. The Initialization, Setup, and Loop. For this program, the initialization does not do anything. The setup sets up the basics for the program to run, mainly making the digital pin "LED_BUILTIN" on the board an output, which will be the blinking light. Finally, the loop runs over and over again after the setup has been completed. In this program, it is told to turn the LED on (to high), wait one second, turn it off (to low), wait one second, and then repeat.
+*Discussion Question 1: Your LED flashes with a delay from the uploaded code. Decrease this delay (after both write instructions)
+until the LED just stops blinking—that is, until the light is still blinking but appears to stay constantly.
+> The value of the delay is now about 10-11 ms. This is 1/100 of what it was originally (1000ms). The delay must be this low so that the LED light looks as if it is constantly on; this is called persistence of vision. A professional field this principle plays a great role in is motion pictures or films. This is because the eye has a rendering of images at 1/16th of a second. Being about this threshold causes the LED to appear as if it is blinking. However, being below it makes the LED appear as if it is constantly on. By exploiting this princiciple the eyes and brain are tricked into thinking a string of pictures is one fluid, continuous motion rather than a rapid succession of still images.
+
+**Part 2 - Controlling an LED with a Potentiometer**
+*Discussion Question 2: What is the difference between an analog and a digital signal? List a few examples of real-world examples that can be described by an analog signal. Likewise, what are the two states that can be conveyed by a digital signal? What happens to the Serial Monitor Refresh rate as you move the potentiometer to control the blinking time?
 
 # Discussion
 
