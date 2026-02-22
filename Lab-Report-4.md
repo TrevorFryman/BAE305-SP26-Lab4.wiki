@@ -1,2 +1,89 @@
 Welcome to the BAE305-SP26-Lab4 wiki!
 # Laboratory 4 - The Brain: Microcontrollers
+* Trevor Fryman
+* Cole Crumbaker
+* Brandon Rutland
+
+# Introduction
+This lab is focus around learning the basics of microcontrollers. During this lab, you will use the Arduino IDE software to program, compile, and upload code to your RedBoard controller that is included with the SparkFun Inventor's kit required for this class. 
+During this lab, you will use a microcontroller to turn an LED on and off. The intensity of the LED will also be controlled using a timer, a comparing circuit, and a PWM.
+> The software for Arduino IED can be downloaded here:https://www.arduino.cc/en/software 
+
+##Objective
+Familiarize yourself with the Arduino IDE and RedBoard.
+> Within the Arduino IDE software, the RedBoard can be found under Arduino UNO
+
+# Material
+* 333 Ohm resistor 
+* SparkFun Inventor's Kit
+>* RedBoard
+>* Photoresistor
+>* One LED (any color)
+>* 10k Ohm potentiometer
+>* 10k resistor
+
+# Methods
+## Equipment
+* Oscilloscope
+* Computer with Arduino IDE
+
+## Tasks
+* Upload a program code that successfully blinks an LED on your Arduino RedBoard.
+* Convert analog inputs to digital signals.
+* Familiarize yourself with the concept of pulse width modulation.
+
+## Procedures
+**Part 1 - Blinking an LED**
+1. Assemble the RedBoard and breadboard onto the SparkFun base.
+2. Connect the RedBoard to a computer with Arduino IDE and start the software.
+>* Select the board "Arduino UNO" by going to Tools -> Board -> Arduino Uno.
+3. Open the "Blink" program and download it
+>* The program can be found by going to Files -> Examples -> Basics -> Blink.
+<img width="826" height="376" alt="image" src="https://github.com/user-attachments/assets/440ffa69-9932-474f-b265-7b11ffb4b07e" />
+
+>Code 1: The _Blink_ program in Arduino IDE.
+
+4. Answer the following questions:
+* What is the program doing?
+* What are the major sections of this program and their purpose?
+5. Connect a 330 Ohm resistor and LED in series to pin 13 on your RedBoard.
+>* Don't forget to connect the circuit to ground.
+
+**Part 2 - Controlling an LED with a Potentiometer**
+1. Open the sample program "Analog Read Serial" and run it on the Arduino.
+>* GO to Examples -> Basics -> AnalogReadSerial.
+2. Keep the previous circuit together. Connect the potentiometer to power (5V and Ground). Insert the variable resistance pin into the A0 on your RedBoard.
+* The program should be operating using the "serial monitor" with the Baud Rate at 9600bps.
+>* To find the serial monitor, go to Tools -> Serial Monitor.
+3. Include the code to control the LED and set the Blinking time to the value that is read from the potentiometer.
+<img width="1018" height="465" alt="image" src="https://github.com/user-attachments/assets/00ac680c-25a0-4f95-9528-481dfcb77345" />
+
+> Code 2: The _Blink_ code and _AnalogReadSerial_ example edited together read values from the potentiometer.
+
+**Part 3 - Controlling an LED with a Photoresistor**
+1. Use the program from **Part 2**, replacing the photoresisotr with a 10k Ohms resistor.
+* 5V pin to photoresistor
+* Ground to the resistor
+* A0 to the node between them
+>* Analog input should be connected between the photodetector and the resistor.
+2. Test different objects that will block light from the photoresistor.
+>* What are the minimum and maximum analog values that are detected in this circuit?
+3. Use the following code with an "if else statement" to turn on the LED only when the photoresistor senses a low brightness. (should work as an automatic nightlight)
+<img width="550" height="637" alt="image" src="https://github.com/user-attachments/assets/73929358-b9a4-4e46-864c-6ad9dc26f347" />
+
+> Code 3: _if else statement_ used to turn the light on and off depending on the light level
+
+**Part 4 - LED dimmer using PWM**
+1. Using the circuit from **Part 2**, change the LED pin to one that is PWM capable.
+2. Reading the voltage from the potentiometer, map the voltage values.
+* Change the mapped values from 0 to 1023, to display values between o to 255 using the function _map(value, fromLow, fromHigh, toLow, toHigh)_.
+*Write these values out using _analogWrite(pin, mappedvalue)_.
+<img width="772" height="442" alt="image" src="https://github.com/user-attachments/assets/602fe13d-2ac9-46b4-b523-302e355f0682" />
+
+> Code 4: Using the _map_ and _analogWrite_ functions within the code.
+
+# Results
+
+# Discussion
+
+# Conclusion
