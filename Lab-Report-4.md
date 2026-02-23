@@ -47,6 +47,9 @@ Familiarize yourself with the Arduino IDE and RedBoard.
 * What is the program doing?
 * What are the major sections of this program and their purpose?
 5. Connect a 330 Ohm resistor and LED in series to pin 13 on your RedBoard.
+<img width="892" height="1190" alt="image" src="https://github.com/user-attachments/assets/d426d1ef-fb06-4bcd-ac95-4d06c5b5e74e" />
+
+
 >* Don't forget to connect the circuit to ground.
 
 **Part 2 - Controlling an LED with a Potentiometer**
