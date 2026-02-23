@@ -61,7 +61,7 @@ Familiarize yourself with the Arduino IDE and RedBoard.
 > Code 2: The _Blink_ code and _AnalogReadSerial_ example edited together read values from the potentiometer.
 
 **Part 3 - Controlling an LED with a Photoresistor**
-1. Use the program from **Part 2**, replacing the photoresisotr with a 10k Ohms resistor.
+1. Use the program from **Part 2**, replacing the photoresistor with a 10k Ohms resistor.
 * 5V pin to photoresistor
 * Ground to the resistor
 * A0 to the node between them
@@ -91,6 +91,19 @@ until the LED just stops blinking—that is, until the light is still blinking b
 
 **Part 2 - Controlling an LED with a Potentiometer**
 *Discussion Question 2: What is the difference between an analog and a digital signal? List a few examples of real-world examples that can be described by an analog signal. Likewise, what are the two states that can be conveyed by a digital signal? What happens to the Serial Monitor Refresh rate as you move the potentiometer to control the blinking time?
+> A. An analog signal can be continuous and can take a value anywhere between the max and minimum range that the circuit/device is set to. A digital signal is discrete and step-based, usually being binary with LOW(0) and HIGH(1). 
+> B. A few real world exampled of analog signals are temperature sensors, microphones, and older radio signals. Two states that can be conveyed by a digital signal are the binary values for LOW(0) and HIGH(1). 
+> C. As we change the potentiometer, the Serial Monitor Refresh Rate would change based on the loop in the circuit. Turning the potentiometer to the left would turn up the refresh rate, while turning it to the right would decrease the refresh rate. 
+
+**Part 3 - Controlling an LED with a Photoresistor
+*Discussion Question 3: Does the LED turn on immediately after blocking the light? What about when you remove the object
+blocking the light, does the LED turn off immediately? Why?
+> The LED does turn on immediately after blocking the light. When the object is removed from blocking the light, the LED turns off immediately. This happens because the threshold set for turning the LED off and back on is set to the values that the photoresistor is reading. When the value crosses a certain number (up or down) the LED is allowed to change from its initial signal, allowing for the light to turn on and off given the photoresistors environment. 
+
+**Part 4 - LED Dimmer using PWM
+*Discussion Question 4: Connect the oscilloscope to the LED pin and observe and record what happens to the signal and the LED
+brightness when you turn the knob of the potentiometer.
+> When the brightness of the LED goes up, the duty cycle increases ON-time percentage due to the inputs on the PWM controller. The ON-time decreases due to the power applied to the circuit. 
 
 # Discussion
 
