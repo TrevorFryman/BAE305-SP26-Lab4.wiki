@@ -82,7 +82,7 @@ Familiarize yourself with the Arduino IDE and RedBoard.
 
 > Code 4: Using the _map_ and _analogWrite_ functions within the code.
 
-# Results/Discussion
+# Results & Discussion
 **Part 1 - Blinking an LED**
 * The _Blink_ program causes a blue light on the RedBoard to blink every second. Within the program, there are three major sections. The Initialization, Setup, and Loop. For this program, the initialization does not do anything. The setup sets up the basics for the program to run, mainly making the digital pin "LED_BUILTIN" on the board an output, which will be the blinking light. Finally, the loop runs over and over again after the setup has been completed. In this program, it is told to turn the LED on (to high), wait one second, turn it off (to low), wait one second, and then repeat.
 *Discussion Question 1: Your LED flashes with a delay from the uploaded code. Decrease this delay (after both write instructions)
