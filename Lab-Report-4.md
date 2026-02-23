@@ -92,7 +92,9 @@ until the LED just stops blinking—that is, until the light is still blinking b
 **Part 2 - Controlling an LED with a Potentiometer**
 *Discussion Question 2: What is the difference between an analog and a digital signal? List a few examples of real-world examples that can be described by an analog signal. Likewise, what are the two states that can be conveyed by a digital signal? What happens to the Serial Monitor Refresh rate as you move the potentiometer to control the blinking time?
 > A. An analog signal can be continuous and can take a value anywhere between the max and minimum range that the circuit/device is set to. A digital signal is discrete and step-based, usually being binary with LOW(0) and HIGH(1). 
+
 > B. A few real world exampled of analog signals are temperature sensors, microphones, and older radio signals. Two states that can be conveyed by a digital signal are the binary values for LOW(0) and HIGH(1). 
+
 > C. As we change the potentiometer, the Serial Monitor Refresh Rate would change based on the loop in the circuit. Turning the potentiometer to the left would turn up the refresh rate, while turning it to the right would decrease the refresh rate. 
 
 **Part 3 - Controlling an LED with a Photoresistor**
