@@ -9,7 +9,7 @@ This lab is focus around learning the basics of microcontrollers. During this la
 During this lab, you will use a microcontroller to turn an LED on and off. The intensity of the LED will also be controlled using a timer, a comparing circuit, and a PWM.
 > The software for Arduino IED can be downloaded here:https://www.arduino.cc/en/software 
 
-#Objective
+# Objective
 Familiarize yourself with the Arduino IDE and RedBoard.
 > Within the Arduino IDE software, the RedBoard can be found under Arduino UNO
 
